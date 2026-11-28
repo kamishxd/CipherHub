@@ -1,5 +1,5 @@
 --[[
-    CipherHub — main.lua
+    CipherHub — autolevi.lua
     Entry point / standalone build.
     Language defaults to English.
 ]]
@@ -29,11 +29,9 @@ local LocalPlayer  = Players.LocalPlayer
 -- ═══════════════════════════════════════════════════════════════
 -- 4. DEPENDENCY STUBS
 --    ⚠️ REPLACE these with your real implementations.
---    They are the functions the rest of the file calls.
 -- ═══════════════════════════════════════════════════════════════
 
 -- ── Fluent UI library ──
--- Replace with the real Fluent source or a require().
 local Fluent = loadstring(game:HttpGet(
     "https://raw.githubusercontent.com/dharmann/Fluent/main/Fluent.lua"
 ))() or error("[CipherHub] Fluent failed to load")
@@ -604,4 +602,4 @@ if _G.ShowInfoUI then CreateInfoUI() end
 Window:SelectTab(1)
 SendNotify("CipherHub", T("notify.ready"))
 
-print("[CipherHub] Loaded successfully (English).")
+print("[CipherHub] autolevi.lua loaded successfully (English).")
